@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T11:58:53.969Z",
+ "fetchedAt": "2026-12-01T19:40:24.521Z",
  "ok": true,
  "errors": [],
  "defcom": [
@@ -71,11 +71,6 @@
    "isChair": false
   },
   {
-   "name": "John Cooper MP",
-   "party": null,
-   "isChair": false
-  },
-  {
    "name": "Sarah Edwards MP",
    "party": null,
    "isChair": false
@@ -112,6 +107,11 @@
   },
   {
    "name": "Nesil Caliskan MP",
+   "party": null,
+   "isChair": false
+  },
+  {
+   "name": "Saqib Bhatti MP",
    "party": null,
    "isChair": false
   }

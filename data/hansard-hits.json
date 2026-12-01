@@ -1,7 +1,103 @@
 {
- "checkedAt": "2026-11-30T11:59:00.349Z",
+ "checkedAt": "2026-12-01T19:40:33.209Z",
  "lookbackDays": 2,
  "hits": [
+  {
+   "id": "beamish",
+   "name": "Lord Beamish",
+   "debate": "Civil Service Pension Scheme - <i>Commons Urgent Question</i>",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/lords/?id=2026-11-30a.22.0&amp;s=defence#g25.4",
+   "excerpt": "Thank you&#8212;I always think of the wonderful place I go to in Beamish. As the noble Lord said, Capita failed with Armed Forces recruitment, Ministry of Defence housing and a range of other contract"
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Defence: Motor Vehicles",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-08-28.23344.h&amp;s=defence",
+   "excerpt": "To ask the Secretary of State for Defence, with reference to the UK armed forces equipment and formations 2026, published on 20 August 2026, what is the status of the 4 HET vehicles the fleet reduced "
+  },
+  {
+   "id": "qureshi",
+   "name": "Yasmin Qureshi",
+   "debate": "Defence: Support for Veterans",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.670.0&amp;s=defence#g670.7",
+   "excerpt": "I welcome the expansion of the Valour network. In my constituency of Bolton South and Walkden, the Slaterfield Veterans and Residents Association runs an armed forces breakfast club every Saturday, of"
+  },
+  {
+   "id": "bailey",
+   "name": "Calvin Bailey",
+   "debate": "Defence: Reservists",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.672.4&amp;s=defence#g672.6",
+   "excerpt": "Through some 15,000 signatories to the armed forces covenant, almost 10,000 employer recognition scheme participants and the defence relationship management team, we have encouraged additional leave f"
+  },
+  {
+   "id": "pollard",
+   "name": "Luke Pollard",
+   "debate": "Defence: RAF Fighter Jet Procurement",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.674.0&amp;s=defence#g674.2",
+   "excerpt": "The Government inherited a defence procurement system that was slow, bureaucratic, expensive and unsuited to the threats we face today. That is why we have made reforming procurement a key part of war"
+  },
+  {
+   "id": "pollard",
+   "name": "Luke Pollard",
+   "debate": "Defence: Royal Navy: Surface Fleet",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.674.7&amp;s=defence#g674.9",
+   "excerpt": "After years of hollowing out and underfunding, we are now getting the investment we need in our Royal Navy. That means not just building the Type 26 and 31 ships, but a shipbuilding programme that inc"
+  },
+  {
+   "id": "amartin",
+   "name": "Amanda Martin",
+   "debate": "Defence: British Jobs and Skills",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.677.3&amp;s=defence#g677.4",
+   "excerpt": "What steps his Department is taking to encourage defence contractors to prioritise British jobs and skills."
+  },
+  {
+   "id": "streeting",
+   "name": "Wes Streeting",
+   "debate": "Defence: Topical Questions",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.681.5&amp;s=defence#g681.7",
+   "excerpt": "Labour is turning the tide on years of neglect and underinvestment in our armed forces and our nation&#8217;s  defences. We are delivering the biggest sustained increase in defence spending since the "
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Training",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45212.h&amp;s=defence#g45212.q0",
+   "excerpt": "To ask the Secretary of State for Defence, what assessment he has made of the adequacy of military training and education programmes for preparing personnel for modern warfare."
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Conflict: Health Services",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45209.h&amp;s=defence#g45209.q0",
+   "excerpt": "To ask the Secretary of State for Defence, what joint planning has taken place between his Department and the NHS to support wartime casualty management."
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Ministry of Defence: North West",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45214.h&amp;s=defence",
+   "excerpt": "To ask the Secretary of State for Defence, how many jobs in the North West are supported by MOD expenditure in 2025-26."
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Ministry of Defence: North West",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45213.h&amp;s=defence",
+   "excerpt": "To ask the Secretary of State for Defence, what proportion of MOD expenditure in the North West was spent with North West-based companies in 2025-26."
+  },
   {
    "id": "coaker",
    "name": "Lord Coaker",
@@ -9,6 +105,118 @@
    "date": "2026-12-01",
    "link": "https://www.theyworkforyou.com/calendar/?d=2026-12-01#cal57311",
    "excerpt": "uk"
+  },
+  {
+   "id": "beamish",
+   "name": "Lord Beamish",
+   "debate": "Civil Service Pension Scheme - <i>Commons Urgent Question</i>",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/lords/?id=2026-11-30a.22.0&amp;s=armed+forces#g25.4",
+   "excerpt": "Thank you&#8212;I always think of the wonderful place I go to in Beamish. As the noble Lord said, Capita failed with Armed Forces recruitment, Ministry of Defence housing and a range of other contract"
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Defence: Motor Vehicles",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-08-28.23344.h&amp;s=armed+forces#g23344.q0",
+   "excerpt": "To ask the Secretary of State for Defence, with reference to the UK armed forces equipment and formations 2026, published on 20 August 2026, what is the status of the 4 HET vehicles the fleet reduced "
+  },
+  {
+   "id": "streeting",
+   "name": "Wes Streeting",
+   "debate": "Defence: Reindustrialisation",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.665.5&amp;s=armed+forces#g665.11",
+   "excerpt": "I wish the House a very happy St Andrew&#8217;s day and join you, Mr Speaker, in thanking Wayne not just for his years of service to this House, but for his outstanding public service as a member of o"
+  },
+  {
+   "id": "qureshi",
+   "name": "Yasmin Qureshi",
+   "debate": "Defence: Support for Veterans",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.670.0&amp;s=armed+forces#g670.7",
+   "excerpt": "I welcome the expansion of the Valour network. In my constituency of Bolton South and Walkden, the Slaterfield Veterans and Residents Association runs an armed forces breakfast club every Saturday, of"
+  },
+  {
+   "id": "bailey",
+   "name": "Calvin Bailey",
+   "debate": "Defence: Reservists",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.672.4&amp;s=armed+forces#g672.6",
+   "excerpt": "Through some 15,000 signatories to the armed forces covenant, almost 10,000 employer recognition scheme participants and the defence relationship management team, we have encouraged additional leave f"
+  },
+  {
+   "id": "streeting",
+   "name": "Wes Streeting",
+   "debate": "Defence: Topical Questions",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-11-30a.681.5&amp;s=armed+forces#g681.7",
+   "excerpt": "Labour is turning the tide on years of neglect and underinvestment in our armed forces and our nation&#8217;s  defences. We are delivering the biggest sustained increase in defence spending since the "
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Training",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45212.h&amp;s=armed+forces",
+   "excerpt": "To ask the Secretary of State for Defence, what assessment he has made of the adequacy of military training and education programmes for preparing personnel for modern warfare."
+  },
+  {
+   "id": "bailey",
+   "name": "Calvin Bailey",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Conflict: Health Services",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45209.h&amp;s=armed+forces#g45209.r0",
+   "excerpt": "The Ministry of Defence (MOD) is working closely with DHSC, NHS England, the Devolved Administrations and NATO partners to ensure the UK and our allies plan seriously and collaboratively for the welfa"
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Training",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45211.h&amp;s=armed+forces",
+   "excerpt": "To ask the Secretary of State for Defence, what changes have been made to professional military education programmes following lessons identified from the war in Ukraine."
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Innovation",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45205.h&amp;s=armed+forces",
+   "excerpt": "To ask the Secretary of State for Defence, what measures are being taken to accelerate the adoption of new technologies within the Armed Forces."
+  },
+  {
+   "id": "roome",
+   "name": "Ian Roome",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Housing",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-25.46634.h&amp;s=armed+forces",
+   "excerpt": "To ask the Secretary of State for Defence, whether he will accept all 19 recommendations of the Elphicke Ross Review into Single Living Accommodation."
+  },
+  {
+   "id": "pollard",
+   "name": "Luke Pollard",
+   "debate": "Written Answers &#8212; Ministry of Defence: Defence: Artificial Intelligence",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45199.h&amp;s=armed+forces#g45199.r0",
+   "excerpt": "The Ministry of Defence (MOD) is exploring and incorporating artificial intelligence across Defence where appropriate, based on operational requirements and subject to appropriate safety, security and"
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45197.h&amp;s=armed+forces",
+   "excerpt": "To ask the Secretary of State for Defence, what role the Military Strategic Headquarters has in overseeing force readiness across the Armed Forces."
+  },
+  {
+   "id": "bailey",
+   "name": "Calvin Bailey",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Training",
+   "date": "2026-11-30",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-20.45212.h&amp;s=MoD+procurement#g45212.r0",
+   "excerpt": "Evaluation and development of military training and education is one of the core components of the Defence Systems Approach to Training. This evaluation and development are focused on ensuring that mi"
   }
  ]
 }
