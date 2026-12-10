@@ -1,262 +1,222 @@
 {
- "checkedAt": "2026-12-09T15:11:37.776Z",
+ "checkedAt": "2026-12-10T17:03:44.359Z",
  "lookbackDays": 2,
  "hits": [
   {
-   "id": "sandher",
-   "name": "Louise Sandher-Jones",
-   "debate": "Women in the Armed Forces",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-08a.40.0&amp;s=defence#g45.1",
-   "excerpt": "It is a pleasure to serve under your chairmanship, Mr Betts. I congratulate the hon. Member for Glastonbury and Somerton (Sarah Dyke) on securing the debate and on going at an incredible pace to get i"
+   "id": "francois",
+   "name": "Mark Francois",
+   "debate": "Management of Basildon University Hospital &#8212; [Valerie Vaz in the Chair]",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-09a.134.0&amp;s=defence#g135.1",
+   "excerpt": "Yes. In fact, this morning I was sent a message about the hospital by someone who I believe is a mutual friend of ours. I will read it out in the debate&#8212;with her permission&#8212;so I back up ev"
   },
   {
-   "id": "bailey",
-   "name": "Calvin Bailey",
-   "debate": "Women in the Armed Forces",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-08a.40.0&amp;s=defence#g45.1",
-   "excerpt": "It is a pleasure to serve under your chairmanship, Mr Betts. I congratulate the hon. Member for Glastonbury and Somerton (Sarah Dyke) on securing the debate and on going at an incredible pace to get i"
+   "id": "streeting",
+   "name": "Wes Streeting",
+   "debate": "Management of Basildon University Hospital &#8212; [Valerie Vaz in the Chair]",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-09a.134.0&amp;s=defence#g135.1",
+   "excerpt": "Yes. In fact, this morning I was sent a message about the hospital by someone who I believe is a mutual friend of ours. I will read it out in the debate&#8212;with her permission&#8212;so I back up ev"
   },
   {
-   "id": "dyke",
-   "name": "Sarah Dyke",
-   "debate": "Women in the Armed Forces",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-08a.40.0&amp;s=defence#g45.1",
-   "excerpt": "It is a pleasure to serve under your chairmanship, Mr Betts. I congratulate the hon. Member for Glastonbury and Somerton (Sarah Dyke) on securing the debate and on going at an incredible pace to get i"
-  },
-  {
-   "id": "obesejecty",
-   "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Housing",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49484.h&amp;s=defence#g49484.q0",
-   "excerpt": "To ask the Secretary of State for Defence, in which constituencies, and in what quantity, are located the SFA units which are deemed to have fallen below the Defence Minimum Standard as at the most re"
-  },
-  {
-   "id": "twigg",
-   "name": "Derek Twigg",
-   "debate": "Written Answers &#8212; Ministry of Defence: Unmanned Air Systems: Procurement",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-25.46576.h&amp;s=defence#g46576.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what opportunities will be available for UK-based developers of autonomous aircraft and mission-autonomy software to participate in the Collaborative Combat "
+   "id": "dinenage",
+   "name": "Dame Caroline Dinenage",
+   "debate": "Incitement to Sexual Violence (Prohibition)",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/debates/?id=2026-12-09a.332.0&amp;s=defence#g332.2",
+   "excerpt": "I beg to move,That leave be given to bring in a Bill to prohibit the incitement of sexual violence; to create offences in connection with such incitement; and for connected purposes.It is a crime in t"
   },
   {
    "id": "obesejecty",
    "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: HMS Protector",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-27.47305.h&amp;s=defence#g47305.q0",
-   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 26 November 2026, to question 44749 on HMS Protector, what discussions he has had with the Secretary of State for Foreign, Commonwe"
+   "debate": "Written Answers &#8212; Foreign, Commonwealth and Development Office: Israel: Arms Trade",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-04.49763.h&amp;s=defence#g49763.q0",
+   "excerpt": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, if he will review a) sanctions and b) restrictions on defence exports with respect to Israel following the Israeli elec"
+  },
+  {
+   "id": "cartlidge",
+   "name": "James Cartlidge",
+   "debate": "Written Answers &#8212; Ministry of Defence: Independent Inquiry relating to Afghanistan: Expenditure",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-01.48706.h&amp;s=defence#g48706.q0",
+   "excerpt": "To ask the Secretary of State for Defence, what the cost has been to date of the Independent Inquiry relating to Afghanistan."
   },
   {
    "id": "sanderson",
    "name": "Stuart Anderson",
    "debate": "Written Answers &#8212; Ministry of Defence: Unmanned Marine Systems: North Atlantic Ocean",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47965.h&amp;s=defence#g47965.q0",
-   "excerpt": "To ask the Secretary of State for Defence, whether Atlantic Net was commissioned in response to an increase in Russian naval activity around the UK."
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Unmanned Marine Systems: North Atlantic Ocean",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47961.h&amp;s=defence#g47961.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what milestones have been established before the declaration of minimum deployable capability for the Atlantic Net programme."
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Navy: North Atlantic Ocean",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47959.h&amp;s=defence#g47959.q0",
-   "excerpt": "To ask the Secretary of State for Defence, how his Department plans to integrate Atlantic Net data with (a) existing crewed fleet and (b) RAF surveillance operations."
-  },
-  {
-   "id": "obesejecty",
-   "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Global Combat Air Programme",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.48093.h&amp;s=defence#g48093.q0",
-   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 26 November 2026, to question 45615 on Global Combat Air Programme, whether the ability to make Tempest an uncrewed platform is inc"
-  },
-  {
-   "id": "obesejecty",
-   "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Lasers: Weapons",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.48088.h&amp;s=defence#g48088.q0",
-   "excerpt": "To ask the Secretary of State for Defence, how many Dragonfire systems have been ordered to date."
-  },
-  {
-   "id": "obesejecty",
-   "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Warships",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-27.47489.h&amp;s=defence#g47489.q0",
-   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 26 November 2026, to question 40594 on Warships, what were the 18 Royal Navy vessels the surface fleet decreased by between 2 May 1"
-  },
-  {
-   "id": "obesejecty",
-   "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Tomahawk Missiles: Procurement",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49513.h&amp;s=defence#g49513.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what progress he has made on upgrading the Royal Navy&#8217;s Tomahawk Land Attack Missiles to the Block V standard."
-  },
-  {
-   "id": "obesejecty",
-   "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.48087.h&amp;s=defence#g48087.q0",
-   "excerpt": "To ask the Secretary of State for Defence, with reference to the Press release, Grants up to &#163;45 million boost UK growth as Ministry of Defence funds national munitions production, published on 2"
-  },
-  {
-   "id": "obesejecty",
-   "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Defence: Seized Articles",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49491.h&amp;s=defence",
-   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 13 November 2026, to question 41670 on Defence: Seized Articles, under what legislation did the direct contract award take place."
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47974.h&amp;s=defence#g47974.q0",
+   "excerpt": "To ask the Secretary of State for Defence, what recent discussions he has had with NATO allies on (a) surveillance and (b) defence of the GIUK Gap."
   },
   {
    "id": "obesejecty",
    "name": "Ben Obese-Jecty",
    "debate": "Written Answers &#8212; Ministry of Defence: Guided Weapons: Procurement",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49319.h&amp;s=defence#g49319.q0",
-   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 20 April 2026, to question 125446 on Guided Weapons: Procurement, what recent progress has he made in developing a hypersonic test "
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.49203.h&amp;s=defence#g49203.q0",
+   "excerpt": "To ask the Secretary of State for Defence, who is the Industry Mission Partner for the hypersonics programme."
   },
   {
    "id": "obesejecty",
    "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: RAF Lakenheath: Unmanned Air Systems",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.48083.h&amp;s=defence#g48083.q0",
-   "excerpt": "To ask the Secretary of State for Defence, whether the Ministry of Defence police and Suffolk Police worked with USAF security forces to respond to &#8288;reports of unauthorised drone activity at RAF"
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.48003.h&amp;s=defence#g48003.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what estimate he has made of the number of jobs that will be created through the &#163;1.5 billion pledge to establish an &#8216;always on&#8217; munitions p"
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.48000.h&amp;s=defence#g48000.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what recent discussions he has had with BAE Systems regarding the future role of the Glascoed site in expanding sovereign UK munitions production."
+   "debate": "Written Answers &#8212; Ministry of Defence: Guided Weapons: Procurement",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.49194.h&amp;s=defence#g49194.q0",
+   "excerpt": "To ask the Secretary of State for Defence, with reference to the answer of 20 April 2026 to Question 125446 on Guided Weapons: Procurement, what joint hypersonic projects did his Department work on wi"
   },
   {
    "id": "obesejecty",
    "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Patrol Craft",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47682.h&amp;s=defence#g47682.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what the out of service date is of the Royal Navy&#8217;s Archer-class of vessel."
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47992.h&amp;s=defence#g47992.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what estimate he has made of the increase in domestic munitions production capacity that will result from the pledge to establish an always on munitions prod"
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47986.h&amp;s=defence#g47986.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what progress he has made on establishing at least six new energetics and munitions factories."
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47980.h&amp;s=defence#g47980.q0",
-   "excerpt": "To ask the Secretary of State for Defence, how many and what proportion of the feasibility studies commissioned by his Department recommended the establishment of new munitions production facilities i"
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47977.h&amp;s=defence#g47977.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what assessment he has made of the resilience of supply chains for explosives and propellants used in munitions production."
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47976.h&amp;s=defence#g47976.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what criteria his Department will use to assess bids for grants for new munitions production facilities."
-  },
-  {
-   "id": "sanderson",
-   "name": "Stuart Anderson",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Manufacturing Industries",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47975.h&amp;s=defence#g47975.q0",
-   "excerpt": "To ask the Secretary of State for Defence, what estimate he has made of the potential number of applications for new energetics production facilities under the first capital grant window."
-  },
-  {
-   "id": "sandher",
-   "name": "Louise Sandher-Jones",
-   "debate": "Women in the Armed Forces",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-08a.40.0&amp;s=armed+forces#g45.1",
-   "excerpt": "It is a pleasure to serve under your chairmanship, Mr Betts. I congratulate the hon. Member for Glastonbury and Somerton (Sarah Dyke) on securing the debate and on going at an incredible pace to get i"
-  },
-  {
-   "id": "bailey",
-   "name": "Calvin Bailey",
-   "debate": "Women in the Armed Forces",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-08a.40.0&amp;s=armed+forces#g45.1",
-   "excerpt": "It is a pleasure to serve under your chairmanship, Mr Betts. I congratulate the hon. Member for Glastonbury and Somerton (Sarah Dyke) on securing the debate and on going at an incredible pace to get i"
-  },
-  {
-   "id": "dyke",
-   "name": "Sarah Dyke",
-   "debate": "Women in the Armed Forces",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/whall/?id=2026-12-08a.40.0&amp;s=armed+forces#g45.1",
-   "excerpt": "It is a pleasure to serve under your chairmanship, Mr Betts. I congratulate the hon. Member for Glastonbury and Somerton (Sarah Dyke) on securing the debate and on going at an incredible pace to get i"
+   "debate": "Written Answers &#8212; Ministry of Defence: F-35 Aircraft: Procurement",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.49188.h&amp;s=defence#g49188.q0",
+   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 9 July 2026, to question 15063 on F-35 Aircraft: Engines, whether he has established an implementation timeline for the F-35 progra"
   },
   {
    "id": "obesejecty",
    "name": "Ben Obese-Jecty",
-   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Housing",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49484.h&amp;s=armed+forces",
-   "excerpt": "To ask the Secretary of State for Defence, in which constituencies, and in what quantity, are located the SFA units which are deemed to have fallen below the Defence Minimum Standard as at the most re"
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Artificial Intelligence",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.49184.h&amp;s=defence#g49184.q0",
+   "excerpt": "To ask the Secretary of State for Defence, which AI-native mission orchestration platform is used by the a) British Army and b) Royal Air Force."
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Defence Investors&#8217; Advisory Group",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.48943.h&amp;s=defence",
+   "excerpt": "To ask the Secretary of State for Defence, with reference to The Defence Finance and Investment Strategy (CP 1710), by what date will he make the Defence Investors Advisory Group permanent and increas"
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Convention on Certain Conventional Weapons",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49488.h&amp;s=defence#g49488.q0",
+   "excerpt": "To ask the Secretary of State for Defence, what UK weapons systems are included within the scope of the United Nations Convention on Certain Conventional Weapons systems."
+  },
+  {
+   "id": "cartlidge",
+   "name": "James Cartlidge",
+   "debate": "Written Answers &#8212; Ministry of Defence: Defence: Procurement",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.48896.h&amp;s=defence",
+   "excerpt": "To ask the Secretary of State for Defence, what steps his Department is taking to ensure that sovereign decision making and freedom of action are prioritised in procurement decisions."
+  },
+  {
+   "id": "cartlidge",
+   "name": "James Cartlidge",
+   "debate": "Written Answers &#8212; Ministry of Defence: Defence: Procurement",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.48825.h&amp;s=defence",
+   "excerpt": "To ask the Secretary of State for Defence, what measurable outcomes have been achieved by his Department's SME Hub; and if he will set out the performance indicators it uses to assess progress."
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Global Combat Air Programme",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-04.49734.h&amp;s=defence#g49734.q0",
+   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 3 December 2026 to question 46792 on Global Combat Air Programme, whether all three nations have provided an equal share of funding"
+  },
+  {
+   "id": "cartlidge",
+   "name": "James Cartlidge",
+   "debate": "Written Answers &#8212; Ministry of Defence: AUKUS: Nuclear Submarines",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.48791.h&amp;s=defence#g48791.q0",
+   "excerpt": "To ask the Secretary of State for Defence, with reference to his Department's speech entitled Defence Secretary Wes Streeting speech at Atlantic Future Forum, published on 12 November 2026, whether hi"
+  },
+  {
+   "id": "streeting",
+   "name": "Wes Streeting",
+   "debate": "Written Answers &#8212; Ministry of Defence: AUKUS: Nuclear Submarines",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.48791.h&amp;s=defence#g48791.q0",
+   "excerpt": "To ask the Secretary of State for Defence, with reference to his Department's speech entitled Defence Secretary Wes Streeting speech at Atlantic Future Forum, published on 12 November 2026, whether hi"
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Global Combat Air Programme",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49489.h&amp;s=defence#g49489.q0",
+   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 2 December 2026, to question 47402 on Global Combat Air Programme, and with reference to the RAF&#8217;s Team Tempest website, what"
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Ammunition: Factories",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49322.h&amp;s=defence#g49322.q0",
+   "excerpt": "To ask the Secretary of State for Defence, by when does he expect to have selected the location for each of the first six new UK energetics and munitions factories."
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Ministry of Defence: Staff",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-04.41075.h&amp;s=defence",
+   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 8 September 2026, to question 23074 on Ministry of Defence: Staff, when in autumn he plans to publish the Ministry of Defence&#8217"
+  },
+  {
+   "id": "sanderson",
+   "name": "Stuart Anderson",
+   "debate": "Written Answers &#8212; Ministry of Defence: National Security: Standards",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-25.46774.h&amp;s=defence#g46774.q0",
+   "excerpt": "To ask the Secretary of State for Defence, what progress has been made through the Fortitude programme in translating NATO civil preparedness baselines into operational planning."
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Army: Guided Weapons",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-01.48707.h&amp;s=defence#g48707.q0",
+   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 01 December 2026, to question 45451 on Unmanned Air Systems, what recent progress has he made on developing the Army&#8217;s Land G"
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Artificial Intelligence",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-02.49184.h&amp;s=armed+forces",
+   "excerpt": "To ask the Secretary of State for Defence, which AI-native mission orchestration platform is used by the a) British Army and b) Royal Air Force."
   },
   {
    "id": "pollard",
    "name": "Luke Pollard",
-   "debate": "Written Answers &#8212; Ministry of Defence: F-35 Aircraft",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47683.h&amp;s=armed+forces#g47683.r0",
-   "excerpt": "As I suspect the hon. Gentleman realises, I am withholding the information as it would harm the capability, effectiveness, and security of the Armed Forces."
+   "debate": "Written Answers &#8212; Ministry of Defence: Ministry of Defence: Climate Change",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-03.49592.h&amp;s=armed+forces#g49592.r0",
+   "excerpt": "As set out in the Strategic Defence Review, Defence recognises climate and nature crises as persistent transnational challenges that will shape the operating environment. Climate change can exacerbate"
+  },
+  {
+   "id": "obesejecty",
+   "name": "Ben Obese-Jecty",
+   "debate": "Written Answers &#8212; Ministry of Defence: Armed Forces: Radio",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-01.48678.h&amp;s=armed+forces",
+   "excerpt": "To ask the Secretary of State for Defence, pursuant to the answer of 01 December 2026, to question 45617 on Armed Forces: Radio, by when will a sustained Common Access Point be decided upon with regar"
   },
   {
    "id": "pollard",
    "name": "Luke Pollard",
-   "debate": "Written Answers &#8212; Ministry of Defence: Ministry of Defence: Lithium",
-   "date": "2026-12-08",
-   "link": "https://www.theyworkforyou.com/wrans/?id=2026-11-30.47934.h&amp;s=MoD+procurement#g47934.r0",
-   "excerpt": "The Department is working to better understand current and future Defence demand for lithium, including mapping supply-chain dependencies and incorporating more resilient UK and allied sources of supp"
+   "debate": "Written Answers &#8212; Ministry of Defence: Uncrewed Systems: Minerals",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-01.48502.h&amp;s=armed+forces#g48502.r0",
+   "excerpt": "In the Defence Investment Plan, this government announced the largest ever drone investment for our Armed Forces, more than &#163;5 billion over the next four years. Investment will drive transformati"
+  },
+  {
+   "id": "pollard",
+   "name": "Luke Pollard",
+   "debate": "Written Answers &#8212; Ministry of Defence: Defence: Seized Articles",
+   "date": "2026-12-09",
+   "link": "https://www.theyworkforyou.com/wrans/?id=2026-12-01.48599.h&amp;s=MoD+procurement#g48599.r0",
+   "excerpt": "The Procurement Act 2023 does not apply to this procurement as Ukraine, acting as the principal party, has authorised the UK MOD to act in an agency capacity to obtain and/or acquire defence and human"
   }
  ]
 }
